@@ -1,0 +1,6 @@
+{
+  "name": "Digital Business Card Maker 2026",
+  "description": "Create beautiful, colorful digital business cards and landing page linktree setups directly for Doctors, Lawyers, and Shopkeepers. Integrated with custom one-click WhatsApp chats, clickable social profiles, designs matching Junaid Ul Haque Sheikh, and active QR scanner tags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
